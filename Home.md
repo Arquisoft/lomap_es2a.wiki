@@ -4,10 +4,10 @@
 30/01/2023
 
 ## Participantes
-Felipe García Gómez - UO285267
-Santiago López Laso - UO277369
-Guillermo Pulido Fernández - UO282716
-Mauro Varea Fernández - UO270734
+* Felipe García Gómez - UO285267
+* Santiago López Laso - UO277369
+* Guillermo Pulido Fernández - UO282716
+* Mauro Varea Fernández - UO270734
 
 ## Descripción decisiones arquitectónicas
 * Todas las ramas seguirán el formato <UOXXXXXX-DescripciónDeLaRama>.
