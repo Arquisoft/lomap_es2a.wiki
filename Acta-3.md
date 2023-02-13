@@ -1,0 +1,23 @@
+## Fecha
+13/02/2023
+
+## Participantes
+* Felipe García Gómez - UO285267
+* Santiago López Laso - UO277369
+* Guillermo Pulido Fernández - UO282716
+* Mauro Varea Fernández - UO270734
+
+## Eventos importantes
+* Nuestro integrante Mauro Varea Fernández, nos notifica que abandona la asignatura y, por tanto, el grupo de trabajo.
+
+## Trabajo realizado
+* Todos los miembros del grupo han realizado su parte de la documentación y la han subido a la rama Develop.
+* Se ha desplegado esta documentación en GitHub Pages.
+
+## Descripción decisiones 
+  
+## Trabajo próxima sesión
+* Para la próxima semana la primera versión de la documentación debe estar hecha. Se acuerda el siguiente reparto de apartados:
+   * Felipe se encargará de los apartados 04 a 06
+   * Guillermo se encargará de los apartados 07 a 09
+   * Santiago se encargará de los apartados 10 a 12
