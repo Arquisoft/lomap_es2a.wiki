@@ -12,7 +12,7 @@
 * Mauro creará el tablero KanBan.
 * Felipe se encargará de entender los pods y React.
 * El equipo investigará varias opciones para implementar la base de datos.
-* El equi
+* El equipo investigará Typescript como opción para el proyecto.
 
 ## Descripción decisiones 
 * La documentación se realizara en castellano 
