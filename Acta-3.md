@@ -21,3 +21,4 @@
    * Felipe se encargará de los apartados 04 a 06
    * Guillermo se encargará de los apartados 07 a 09
    * Santiago se encargará de los apartados 10 a 12
+* Guillermo se encargará de modificar las actas anteriores para que las tareas se referencien con las issues
