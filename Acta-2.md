@@ -13,6 +13,13 @@
 * Se backend se usara nodeJS
 * Se ha creado un grupo de Whatsapp para poder
  mantener una mejor comunicación ,si se toma alguna decisión importante respecto el proyecto quedara reflejada en un acta.   
+## Trabajo realizado
+*Guillermo creará la rama developer.
+*Mauro creará el tablero KanBan.
+*Felipe se encargará de entender los pods y React.
+*El equipo investigará varias opciones para implementar la base de datos.
+*El equipo investigará Typescript como opción para el proyecto.
+
 ## Trabajo próxima sesión
 * Para la semana que Felipe revisará apis 
 * Se realizaran los 3 primeros puntos de la documentación
