@@ -15,5 +15,6 @@ _20/02/2023_
 * Se ha desplegado esta documentación en GitHub Pages.
 
 ## Trabajo a realizar
-* Corregir los fallos de la documentación 0.1 indicados por la profesora.
+* Corregir los fallos de la documentación 0.1 indicados por la profesora: 
+* https://github.com/Arquisoft/lomap_es2a/issues/15#issue-1591786734
 * Para la próxima semana intentaremos hacer que se visualice el mapa al ejecutar la aplicación.
