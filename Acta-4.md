@@ -16,5 +16,7 @@ _20/02/2023_
 
 ## Trabajo a realizar
 * Corregir los fallos de la documentación 0.1 indicados por la profesora: 
-* https://github.com/Arquisoft/lomap_es2a/issues/15#issue-1591786734
-* Para la próxima semana intentaremos hacer que se visualice el mapa al ejecutar la aplicación.
+    * Cambiar diagrama de contexto técnico [#13](https://github.com/Arquisoft/lomap_es2a/issues/13)
+    * Justificar decisiones tecnológicas [#14](https://github.com/Arquisoft/lomap_es2a/issues/14)
+    * Especificar como se conseguirán los requisitos de calidad [#15](https://github.com/Arquisoft/lomap_es2a/issues/15)
+* Para la próxima semana intentaremos programar:
