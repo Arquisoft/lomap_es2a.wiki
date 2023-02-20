@@ -8,6 +8,7 @@ _20/02/2023_
 
 ## Descripción de decisiones
 * Se ha decidido utilizar la API OpenStreetMap para la visualización del mapa.
+* Se ha decidido usar MongoDB para implementar la base de datos.
 
 ## Trabajo realizado
 * Todos los miembros del grupo han realizado su parte de la documentación y la han subido a la rama Develop.
